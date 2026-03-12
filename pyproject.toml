@@ -20,3 +20,8 @@ packages = ["src/flepimop2"]
 
 [tool.uv.sources]
 flepimop2 = { git = "https://github.com/ACCIDDA/flepimop2" }
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]
